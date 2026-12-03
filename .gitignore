@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+._*
+.claude/settings.local.json
+
+# Material interno e configuração local (o repositório é público)
+.claude/
+1. Marca/
+Aumi_Conteudo_e_Guia_do_Site.pdf
